@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple E-Commerce Portal</title>
+  <link rel="stylesheet" href="C:\intelFPGA\17.0\webproject1.css">
+   
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <header>
+    <h1>ShopEase</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Product Items</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#login">Login</a></li>
+        <li><a href="#orders">Orders</a></li>
+        <li><a href="#wishlist">Wishlist</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#about">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>Welcome to ShopEase!</h2>
+    <p>Your one-stop shop for everything you love!</p>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products">
+    <h2>Product Items</h2>
+    <div class="product-list">
+      <div class="product-card">
+        <h3>Smartphone</h3>
+        <p>₹20,000</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <h3>Headphones</h3>
+        <p>₹2,000</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <h3>Smartwatch</h3>
+        <p>₹5,000</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Form -->
+  <section id="register">
+    <h2>User Registration</h2>
+    <form id="registerForm" onsubmit="return validateRegister()">
+      <input type="text" id="regName" placeholder="Full Name">
+      <input type="email" id="regEmail" placeholder="Email">
+      <input type="password" id="regPassword" placeholder="Password">
+      <button type="submit">Register</button>
+    </form>
+    <p id="regMsg"></p>
+  </section>
+
+  <!-- Login Form -->
+  <section id="login">
+    <h2>User Login</h2>
+    <form id="loginForm" onsubmit="return validateLogin()">
+      <input type="email" id="loginEmail" placeholder="Email">
+      <input type="password" id="loginPassword" placeholder="Password">
+      <button type="submit">Login</button>
+    </form>
+    <p id="loginMsg"></p>
+  </section>
+
+  <!-- Orders Section -->
+  <section id="orders">
+    <h2>Orders List</h2>
+    <ul>
+      <li>Order #101 – Smartphone</li>
+      <li>Order #102 – Headphones</li>
+    </ul>
+  </section>
+
+  <!-- Wishlist Section -->
+  <section id="wishlist">
+    <h2>Wishlist</h2>
+    <ul>
+      <li>Smartwatch</li>
+      <li>Laptop Bag</li>
+    </ul>
+  </section>
+
+  <!-- Comments and Reviews -->
+  <section id="reviews">
+    <h2>Customer Reviews</h2>
+    <p>"Great quality and fast delivery!" – Riya</p>
+    <p>"Affordable prices, will buy again." – Arjun</p>
+  </section>
+
+  <!-- Customer Care -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@shopease.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+
+  <!-- About Us -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>ShopEase is a simple online store built with passion for learning and creativity.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ShopEase | All Rights Reserved</p>
+  </footer>
+
+  <script src="C:\intelFPGA\17.0\webproject.js"></script>
+</body>
+</html>
